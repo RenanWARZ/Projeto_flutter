@@ -14,8 +14,8 @@ class _NavbarScreenState extends State<NavbarScreen> {
     return Scaffold(
       drawer: Navbar(),
       appBar: AppBar(
-        title: Text("Navbar"),
-        centerTitle: true,
+        title:  Center(child: Text("Navbar")),
+        // centerTitle: true,
         backgroundColor: Colors.blueAccent,
         foregroundColor: Colors.white,
       ),

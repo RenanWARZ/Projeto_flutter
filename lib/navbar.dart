@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 class Navbar extends StatefulWidget {
   const Navbar({super.key});
@@ -15,13 +16,30 @@ class _NavbarState extends State<Navbar> {
         children: [
           Expanded(
             flex: 5,
-            child: Container(width: double.infinity, color: Colors.blueAccent),
+            child: Container(width: double.infinity, color: Colors.black,
+            child: Padding(
+              padding: const EdgeInsets.all(1.0),
+              child: Container(
+                clipBehavior: Clip.antiAlias,
+                decoration: BoxDecoration(shape: BoxShape.circle),
+                child: Image.network(
+                  fit: BoxFit.fill,"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhaLS6mJnAscEdv6PASmhVBIy8HcG8ltwvWA&s"),
+              ),
+            ),),
           ),
 
-          // Expanded(
-          //   flex: 9,
-          //   child: Container(width: double.infinity, color: Colors.orange),
-          // ),
+          Expanded(
+            flex: 9,
+            child: Container(width: double.infinity, color: Colors.white,
+            child: Column(
+              children: [
+                ListTile(title: Text("Home"), onTap: () => Navigator.of(context).pushReplacementNamed('/home'),),
+                ListTile(title: Text("Perfil"), onTap: () => Navigator.of(context).pushReplacementNamed('/perfil'),),
+                Spacer(),
+                ListTile(title: Text("Sair"), onTap: () => SystemNavigator.pop(),),
+              ],
+            )),
+          ),
         ],
       ),
     );

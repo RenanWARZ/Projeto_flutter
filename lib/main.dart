@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:navbar_application/navbar_screen.dart';
+import 'package:navbar_application/perfil_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,13 +12,17 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: 'Projeto Flutter',
       theme: ThemeData(
        
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: NavbarScreen(),
+      initialRoute: '/home',
       debugShowCheckedModeBanner: false,
+      routes: {
+        '/home': (context) => NavbarScreen(),
+        '/perfil': (context) => PerfilScreen(),
+      },
     );
   }
 }
