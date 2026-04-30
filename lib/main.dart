@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
        
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      initialRoute: '/home',
+     initialRoute: '/home',
       debugShowCheckedModeBanner: false,
       routes: {
         '/home': (context) => NavbarScreen(),

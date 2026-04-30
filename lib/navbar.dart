@@ -18,19 +18,19 @@ class _NavbarState extends State<Navbar> {
             flex: 5,
             child: Container(width: double.infinity, color: Colors.black,
             child: Padding(
-              padding: const EdgeInsets.all(1.0),
+              padding: const EdgeInsets.all(28.0),
               child: Container(
                 clipBehavior: Clip.antiAlias,
                 decoration: BoxDecoration(shape: BoxShape.circle),
                 child: Image.network(
-                  fit: BoxFit.fill,"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhaLS6mJnAscEdv6PASmhVBIy8HcG8ltwvWA&s"),
+                  fit: BoxFit.fill,"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe3gm_rWvoTezC_ogldr1bs6RJ96DGZO_JwA&s"),
               ),
             ),),
           ),
 
           Expanded(
             flex: 9,
-            child: Container(width: double.infinity, color: Colors.white,
+            child: Container(width: double.infinity, color: Colors.orange,
             child: Column(
               children: [
                 ListTile(title: Text("Home"), onTap: () => Navigator.of(context).pushReplacementNamed('/home'),),

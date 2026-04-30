@@ -16,7 +16,7 @@ class _NavbarScreenState extends State<NavbarScreen> {
       appBar: AppBar(
         title:  Center(child: Text("Navbar")),
         // centerTitle: true,
-        backgroundColor: Colors.blueAccent,
+        backgroundColor: Colors.black,
         foregroundColor: Colors.white,
       ),
     );
